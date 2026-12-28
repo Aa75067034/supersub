@@ -11222,5 +11222,15 @@ proxy-groups:
   interval: 300
   lazy: true
 rules:
+- DOMAIN-SUFFIX,openai.com,WARP优选
+- DOMAIN-SUFFIX,chatgpt.com,WARP优选
+- DOMAIN-SUFFIX,oaistatic.com,WARP优选
+- DOMAIN-SUFFIX,netflix.com,WARP优选
+- DOMAIN-SUFFIX,nflxvideo.net,WARP优选
+- DOMAIN-SUFFIX,disneyplus.com,WARP优选
+- DOMAIN-SUFFIX,spotify.com,WARP优选
+- DOMAIN-SUFFIX,telegram.org,WARP优选
+- DOMAIN-SUFFIX,instagram.com,WARP优选
+- DOMAIN-KEYWORD,openai,WARP优选
 - GEOIP,CN,DIRECT
 - MATCH,自动优选
