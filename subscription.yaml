@@ -11,113 +11,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: JP|JP_speednode_0046
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  sni: hk.catxstar.com
-- name: JP|JP 🇯🇵 | @Raydikalx | 174D18
-  type: vmess
-  server: 116.206.92.180
-  port: 443
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: tcp
-- name: JP|JP 🇯🇵 | @Raydikalx | 54D020
-  type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: JP|JP 🇯🇵 | @Raydikalx | 2F2D37
-  type: vmess
-  server: 141.11.139.102
-  port: 32515
-  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: tcp
-- name: JP|JP 🇯🇵 | @Raydikalx | E4E31B
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: JP|JP 🇯🇵 | @Raydikalx | 3C738A
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: 163.8.44.17
-  network: tcp
-- name: JP|JP 🇯🇵 | @Raydikalx | 558B42
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ''
-  network: tcp
-- name: JP|JP 🇯🇵 | @Raydikalx | 9B5C33
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vless
-- name: JP|JP 🇯🇵 | @Raydikalx | 75C7ED
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: None
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: None
-- name: JP|JP 🇯🇵 | @Raydikalx | 4F96DD
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
 - name: SG|SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -188,228 +81,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: HK|HK 🇭🇰 | @Raydikalx | 41F631
-  type: vmess
-  server: 103.225.22.54
-  port: 56780
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: www.bing.com
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: HK|HK 🇭🇰 | @Raydikalx | 065FA6
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: HK|HK 🇭🇰 | @Raydikalx | F73285
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ''
-  network: tcp
-- name: HK|HK 🇭🇰 | @Raydikalx | F5E9FC
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ''
-  network: tcp
-- name: HK|HK 🇭🇰 | @Raydikalx | 442A15
-  type: vmess
-  server: 156.226.169.36
-  port: 12753
-  uuid: e9b7976f-44c7-47c2-98cb-471481a022db
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: hk2.kkgezi.cloudns.be
-  network: ws
-  ws-opts:
-    path: /adfavvawd
-    headers:
-      Host: hk2.kkgezi.cloudns.be
-- name: HK|HK 🇭🇰 | @Raydikalx | F125F6
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 156.245.232.239
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: HK|HK 🇭🇰 | @Raydikalx | FE9571
-  type: vmess
-  server: 194.99.79.26
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: aksai.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: aksai.org
-- name: HK|HK 🇭🇰 | @Raydikalx | FEFA4C
-  type: vmess
-  server: 38.55.96.246
-  port: 2082
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vmess
-- name: HK|HK 🇭🇰 | @Raydikalx | 925D9B
-  type: vmess
-  server: 45.194.20.61
-  port: 23309
-  uuid: c5f7bfab-65d0-4741-9b19-b9665e66c60c
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 7E8798
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: raw
-- name: KR|KR 🇰🇷 | @Raydikalx | C1BBF7
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: KR|KR 🇰🇷 | @Raydikalx | DCBEC5
-  type: vmess
-  server: 140.238.2.81
-  port: 39892
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-- name: KR|KR 🇰🇷 | @Raydikalx | 3EE2F0
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ''
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 77F675
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 5C22AD
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 93C4EA
-  type: vmess
-  server: 141.164.54.56
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 4D6AD3
-  type: vmess
-  server: 158.247.218.240
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: ''
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | 232D4A
-  type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: KR|KR 🇰🇷 | @Raydikalx | B757F6
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
 - name: US|US_speednode_0183
   type: vless
   server: 140.174.60.5
@@ -737,6 +408,572 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: JP|JP 🇯🇵 | @Raydikalx | 174D18
+  type: vmess
+  server: 116.206.92.180
+  port: 443
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 54D020
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+- name: JP|JP 🇯🇵 | @Raydikalx | 2F2D37
+  type: vmess
+  server: 141.11.139.102
+  port: 32515
+  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | E4E31B
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+- name: JP|JP 🇯🇵 | @Raydikalx | 3C738A
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 163.8.44.17
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 558B42
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 9B5C33
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /vless
+- name: JP|JP 🇯🇵 | @Raydikalx | 75C7ED
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: None
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: None
+- name: JP|JP 🇯🇵 | @Raydikalx | 4F96DD
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 44F403
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 045CE8
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 153F17
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 97C064
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 553B41
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: JP|JP 🇯🇵 | @Raydikalx | 4323FD
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 7E8798
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: raw
+- name: KR|KR 🇰🇷 | @Raydikalx | C1BBF7
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+- name: KR|KR 🇰🇷 | @Raydikalx | DCBEC5
+  type: vmess
+  server: 140.238.2.81
+  port: 39892
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+- name: KR|KR 🇰🇷 | @Raydikalx | 3EE2F0
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 77F675
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 5C22AD
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 93C4EA
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 4D6AD3
+  type: vmess
+  server: 158.247.218.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 232D4A
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | B757F6
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 386335
+  type: vmess
+  server: 158.247.233.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 15FBC3
+  type: vmess
+  server: 158.247.239.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 26D86F
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: ''
+- name: KR|KR 🇰🇷 | @Raydikalx | 168118
+  type: vmess
+  server: 217.142.138.61
+  port: 80
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: KR|KR 🇰🇷 | @Raydikalx | 4F4E2B
+  type: vmess
+  server: 64.176.226.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 41F631
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: www.bing.com
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: HK|HK 🇭🇰 | @Raydikalx | 065FA6
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | F73285
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | F5E9FC
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 442A15
+  type: vmess
+  server: 156.226.169.36
+  port: 12753
+  uuid: e9b7976f-44c7-47c2-98cb-471481a022db
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: hk2.kkgezi.cloudns.be
+  network: ws
+  ws-opts:
+    path: /adfavvawd
+    headers:
+      Host: hk2.kkgezi.cloudns.be
+- name: HK|HK 🇭🇰 | @Raydikalx | F125F6
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 156.245.232.239
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: HK|HK 🇭🇰 | @Raydikalx | FE9571
+  type: vmess
+  server: 194.99.79.26
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: aksai.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: aksai.org
+- name: HK|HK 🇭🇰 | @Raydikalx | FEFA4C
+  type: vmess
+  server: 38.55.96.246
+  port: 2082
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /vmess
+- name: HK|HK 🇭🇰 | @Raydikalx | 925D9B
+  type: vmess
+  server: 45.194.20.61
+  port: 23309
+  uuid: c5f7bfab-65d0-4741-9b19-b9665e66c60c
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | DFDBBC
+  type: vmess
+  server: 47.83.171.176
+  port: 20292
+  uuid: 57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+- name: HK|HK 🇭🇰 | @Raydikalx | F12AF0
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: realname.chinatelecomhk.com
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: HK|HK 🇭🇰 | @Raydikalx | 01F06C
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 049278
+  type: vmess
+  server: dog-hk.kunlun01dns.com
+  port: 21018
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 07D20A
+  type: vmess
+  server: dog-hk.kunlun01dns.com
+  port: 21020
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | ED46C4
+  type: vmess
+  server: dog-hk.kunlun01dns.com
+  port: 21021
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 8F1608
+  type: vmess
+  server: dog-hk.kunlun01dns.com
+  port: 21022
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 666F64
+  type: vmess
+  server: dog-jp.kunlun01dns.com
+  port: 21014
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 77DB66
+  type: vmess
+  server: dog-us.kunlun01dns.com
+  port: 21010
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | CB4912
+  type: vmess
+  server: dog-us.kunlun01dns.com
+  port: 21011
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 5CCFC4
+  type: vmess
+  server: nycqg19zkwacpm1b.v.3dns.vip
+  port: 443
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: nycqg19zkwacpm1b.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: nycqg19zkwacpm1b.v.3dns.vip
+- name: HK|HK 🇭🇰 | @Raydikalx | C25625
+  type: vmess
+  server: qtkdr8jxe3wefxjm.v.3dns.vip
+  port: 443
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /ws-vmess
 - name: WARP-1
   type: wireguard
   server: 162.159.192.1
@@ -814,16 +1051,6 @@ proxy-groups:
 - name: 自动优选
   type: url-test
   proxies:
-  - JP|JP_speednode_0046
-  - JP|JP 🇯🇵 | @Raydikalx | 174D18
-  - JP|JP 🇯🇵 | @Raydikalx | 54D020
-  - JP|JP 🇯🇵 | @Raydikalx | 2F2D37
-  - JP|JP 🇯🇵 | @Raydikalx | E4E31B
-  - JP|JP 🇯🇵 | @Raydikalx | 3C738A
-  - JP|JP 🇯🇵 | @Raydikalx | 558B42
-  - JP|JP 🇯🇵 | @Raydikalx | 9B5C33
-  - JP|JP 🇯🇵 | @Raydikalx | 75C7ED
-  - JP|JP 🇯🇵 | @Raydikalx | 4F96DD
   - SG|SG_speednode_0125
   - SG|SG_speednode_0126
   - SG|SG_speednode_0127
@@ -834,26 +1061,6 @@ proxy-groups:
   - SG|SG_speednode_0132
   - SG|SG_speednode_0133
   - SG|SG_speednode_0134
-  - HK|HK 🇭🇰 | @Raydikalx | 41F631
-  - HK|HK 🇭🇰 | @Raydikalx | 065FA6
-  - HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
-  - HK|HK 🇭🇰 | @Raydikalx | F73285
-  - HK|HK 🇭🇰 | @Raydikalx | F5E9FC
-  - HK|HK 🇭🇰 | @Raydikalx | 442A15
-  - HK|HK 🇭🇰 | @Raydikalx | F125F6
-  - HK|HK 🇭🇰 | @Raydikalx | FE9571
-  - HK|HK 🇭🇰 | @Raydikalx | FEFA4C
-  - HK|HK 🇭🇰 | @Raydikalx | 925D9B
-  - KR|KR 🇰🇷 | @Raydikalx | 7E8798
-  - KR|KR 🇰🇷 | @Raydikalx | C1BBF7
-  - KR|KR 🇰🇷 | @Raydikalx | DCBEC5
-  - KR|KR 🇰🇷 | @Raydikalx | 3EE2F0
-  - KR|KR 🇰🇷 | @Raydikalx | 77F675
-  - KR|KR 🇰🇷 | @Raydikalx | 5C22AD
-  - KR|KR 🇰🇷 | @Raydikalx | 93C4EA
-  - KR|KR 🇰🇷 | @Raydikalx | 4D6AD3
-  - KR|KR 🇰🇷 | @Raydikalx | 232D4A
-  - KR|KR 🇰🇷 | @Raydikalx | B757F6
   - US|US_speednode_0183
   - US|US_speednode_0187
   - US|US_speednode_0273
@@ -894,6 +1101,58 @@ proxy-groups:
   - US|US_speednode_0281
   - US|US_speednode_0225
   - US|US_speednode_0226
+  - JP|JP 🇯🇵 | @Raydikalx | 174D18
+  - JP|JP 🇯🇵 | @Raydikalx | 54D020
+  - JP|JP 🇯🇵 | @Raydikalx | 2F2D37
+  - JP|JP 🇯🇵 | @Raydikalx | E4E31B
+  - JP|JP 🇯🇵 | @Raydikalx | 3C738A
+  - JP|JP 🇯🇵 | @Raydikalx | 558B42
+  - JP|JP 🇯🇵 | @Raydikalx | 9B5C33
+  - JP|JP 🇯🇵 | @Raydikalx | 75C7ED
+  - JP|JP 🇯🇵 | @Raydikalx | 4F96DD
+  - JP|JP 🇯🇵 | @Raydikalx | 44F403
+  - JP|JP 🇯🇵 | @Raydikalx | 045CE8
+  - JP|JP 🇯🇵 | @Raydikalx | 153F17
+  - JP|JP 🇯🇵 | @Raydikalx | 97C064
+  - JP|JP 🇯🇵 | @Raydikalx | 553B41
+  - JP|JP 🇯🇵 | @Raydikalx | 4323FD
+  - KR|KR 🇰🇷 | @Raydikalx | 7E8798
+  - KR|KR 🇰🇷 | @Raydikalx | C1BBF7
+  - KR|KR 🇰🇷 | @Raydikalx | DCBEC5
+  - KR|KR 🇰🇷 | @Raydikalx | 3EE2F0
+  - KR|KR 🇰🇷 | @Raydikalx | 77F675
+  - KR|KR 🇰🇷 | @Raydikalx | 5C22AD
+  - KR|KR 🇰🇷 | @Raydikalx | 93C4EA
+  - KR|KR 🇰🇷 | @Raydikalx | 4D6AD3
+  - KR|KR 🇰🇷 | @Raydikalx | 232D4A
+  - KR|KR 🇰🇷 | @Raydikalx | B757F6
+  - KR|KR 🇰🇷 | @Raydikalx | 386335
+  - KR|KR 🇰🇷 | @Raydikalx | 15FBC3
+  - KR|KR 🇰🇷 | @Raydikalx | 26D86F
+  - KR|KR 🇰🇷 | @Raydikalx | 168118
+  - KR|KR 🇰🇷 | @Raydikalx | 4F4E2B
+  - HK|HK 🇭🇰 | @Raydikalx | 41F631
+  - HK|HK 🇭🇰 | @Raydikalx | 065FA6
+  - HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
+  - HK|HK 🇭🇰 | @Raydikalx | F73285
+  - HK|HK 🇭🇰 | @Raydikalx | F5E9FC
+  - HK|HK 🇭🇰 | @Raydikalx | 442A15
+  - HK|HK 🇭🇰 | @Raydikalx | F125F6
+  - HK|HK 🇭🇰 | @Raydikalx | FE9571
+  - HK|HK 🇭🇰 | @Raydikalx | FEFA4C
+  - HK|HK 🇭🇰 | @Raydikalx | 925D9B
+  - HK|HK 🇭🇰 | @Raydikalx | DFDBBC
+  - HK|HK 🇭🇰 | @Raydikalx | F12AF0
+  - HK|HK 🇭🇰 | @Raydikalx | 01F06C
+  - HK|HK 🇭🇰 | @Raydikalx | 049278
+  - HK|HK 🇭🇰 | @Raydikalx | 07D20A
+  - HK|HK 🇭🇰 | @Raydikalx | ED46C4
+  - HK|HK 🇭🇰 | @Raydikalx | 8F1608
+  - HK|HK 🇭🇰 | @Raydikalx | 666F64
+  - HK|HK 🇭🇰 | @Raydikalx | 77DB66
+  - HK|HK 🇭🇰 | @Raydikalx | CB4912
+  - HK|HK 🇭🇰 | @Raydikalx | 5CCFC4
+  - HK|HK 🇭🇰 | @Raydikalx | C25625
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -947,7 +1206,6 @@ proxy-groups:
 - name: 日本中转
   type: url-test
   proxies:
-  - JP|JP_speednode_0046
   - JP|JP 🇯🇵 | @Raydikalx | 174D18
   - JP|JP 🇯🇵 | @Raydikalx | 54D020
   - JP|JP 🇯🇵 | @Raydikalx | 2F2D37
@@ -957,6 +1215,12 @@ proxy-groups:
   - JP|JP 🇯🇵 | @Raydikalx | 9B5C33
   - JP|JP 🇯🇵 | @Raydikalx | 75C7ED
   - JP|JP 🇯🇵 | @Raydikalx | 4F96DD
+  - JP|JP 🇯🇵 | @Raydikalx | 44F403
+  - JP|JP 🇯🇵 | @Raydikalx | 045CE8
+  - JP|JP 🇯🇵 | @Raydikalx | 153F17
+  - JP|JP 🇯🇵 | @Raydikalx | 97C064
+  - JP|JP 🇯🇵 | @Raydikalx | 553B41
+  - JP|JP 🇯🇵 | @Raydikalx | 4323FD
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
