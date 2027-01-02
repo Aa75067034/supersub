@@ -34,6 +34,34 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+- name: JP|JP 🇯🇵 | @Raydikalx | 256754
+  type: vmess
+  server: 129.225.213.140
+  port: 2095
+  uuid: e6812c30-39d1-486c-9f43-93a18141c120
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: www.bing.com
+  network: ws
+  ws-opts:
+    path: /e6812c30-39d1-486c-9f43-93a18141c120-vm
+    headers:
+      Host: www.bing.com
+- name: JP|JP 🇯🇵 | @Raydikalx | FA023E
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: www.bing.com
+  network: ws
+  ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+    headers:
+      Host: www.bing.com
 - name: JP|JP 🇯🇵 | @Raydikalx | 2F2D37
   type: vmess
   server: 141.11.139.102
@@ -96,15 +124,55 @@ proxies:
   alterId: 0
   cipher: auto
   tls: false
-  servername: None
+  servername: ''
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-    headers:
-      Host: None
-- name: JP|JP 🇯🇵 | @Raydikalx | 735CD7
+- name: SG|SG 🇸🇬 | @Raydikalx | CF0750
   type: vmess
-  server: 82.47.148.15
+  server: 129.226.157.220
+  port: 59121
+  uuid: d9865d63-d95c-454b-ba07-8e88b838a801
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | 9442D3
+  type: vmess
+  server: 13.140.68.94
+  port: 80
+  uuid: 32adde06-2036-416a-de77-2665d5205883
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /@nkka404
+- name: SG|SG 🇸🇬 | @Raydikalx | C83BE5
+  type: vmess
+  server: 149.88.106.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | FEBC1F
+  type: vmess
+  server: 149.88.106.68
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | E8BA0E
+  type: vmess
+  server: 149.88.106.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -112,76 +180,56 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- name: SG|SG_speednode_0125
-  port: 443
-  server: 185.250.38.137
-  skip-cert-verify: true
+- name: SG|SG 🇸🇬 | @Raydikalx | CFF170
+  type: vmess
+  server: 149.88.106.70
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0126
-  port: 443
-  server: 154.26.139.29
-  skip-cert-verify: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | 8F693A
+  type: vmess
+  server: 149.88.106.76
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0127
-  port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | 09309A
+  type: vmess
+  server: 149.88.106.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0128
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
+  servername: ''
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | 8420FF
+  type: vmess
+  server: 149.88.106.83
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: SG|SG 🇸🇬 | @Raydikalx | 62568E
+  type: vmess
+  server: 149.88.107.35
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0130
-  port: 443
-  server: 154.26.139.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0131
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0132
-  port: 443
-  server: 154.26.138.248
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0133
-  port: 443
-  server: 154.26.138.166
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG|SG_speednode_0134
-  port: 443
-  server: 154.26.138.253
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  servername: xmfhlpy.com
+  network: tcp
 - name: HK|HK 🇭🇰 | @Raydikalx | 41F631
   type: vmess
   server: 103.225.22.54
@@ -196,16 +244,6 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: HK|HK 🇭🇰 | @Raydikalx | 065FA6
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
 - name: HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
   type: vmess
   server: 151.247.44.17
@@ -278,18 +316,18 @@ proxies:
     path: /linkvws
     headers:
       Host: aksai.org
-- name: HK|HK 🇭🇰 | @Raydikalx | FEFA4C
+- name: HK|HK 🇭🇰 | @Raydikalx | A13AEB
   type: vmess
-  server: 38.55.96.246
-  port: 2082
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  server: 45.154.13.99
+  port: 10086
+  uuid: 33aed982-5eb8-444f-a439-ea55552f225d
   alterId: 0
   cipher: auto
   tls: false
   servername: ''
   network: ws
   ws-opts:
-    path: /vmess
+    path: /vpn
 - name: HK|HK 🇭🇰 | @Raydikalx | 925D9B
   type: vmess
   server: 45.194.20.61
@@ -300,6 +338,20 @@ proxies:
   tls: false
   servername: ''
   network: tcp
+- name: HK|HK 🇭🇰 | @Raydikalx | 190171
+  type: vmess
+  server: 47.244.120.197
+  port: 23026
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
 - name: KR|KR 🇰🇷 | @Raydikalx | 7E8798
   type: vmess
   server: 129.154.61.196
@@ -318,10 +370,12 @@ proxies:
   alterId: 0
   cipher: auto
   tls: false
-  servername: ''
+  servername: 'null'
   network: ws
   ws-opts:
     path: /cctv13.m3u8
+    headers:
+      Host: 'null'
 - name: KR|KR 🇰🇷 | @Raydikalx | DCBEC5
   type: vmess
   server: 140.238.2.81
@@ -404,97 +458,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- name: US|US_speednode_0183
-  type: vless
-  server: 140.174.60.5
-  port: 443
-  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-  cipher: none
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: US|US_speednode_0187
-  type: vless
-  server: 108.181.14.35
-  port: 443
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-  cipher: none
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: US|US_speednode_0273
-  type: vless
-  server: prsv.space.done.s-keno.ru
-  port: 443
-  uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
-  cipher: none
-  udp: true
-  tls: true
-  servername: prsv.space.done.s-keno.ru
-  client-fingerprint: firefox
-- name: US|US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0251
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0194
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0258
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0265
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|CA_speednode_0001
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0214
-  password: None
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0185
+- name: US|US_speednode_0067
   password: 'null'
   port: 9002
   server: 138.199.35.205
@@ -503,14 +467,168 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0186
+- name: US|US_speednode_0068
+  password: None
   port: 9002
-  server: 138.199.35.212
+  server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0189
+- name: US|US_speednode_0129
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0118
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US|US_speednode_0069
+  password: 'null'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US|US_speednode_0096
+  password: None
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0090
+  password: None
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0111
+  password: 'null'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US|US_speednode_0102
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0123
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0121
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0115
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0119
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US|US_speednode_0130
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0134
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0137
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0146
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0099
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sni: 138.199.35.209
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US|US_speednode_0112
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US|US_speednode_0092
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sni: 138.199.35.214
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US|US_speednode_0066
   password: 'null'
   port: 9002
   server: 138.199.35.208
@@ -519,45 +637,38 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0190
+- name: US|US_speednode_0070
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0071
   password: None
   port: 9002
-  server: 138.199.35.202
+  server: 138.199.35.207
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0193
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0195
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0242
+- name: US|US_speednode_0098
   password: None
   port: 9002
-  server: 138.199.35.197
+  server: 138.199.35.201
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0197
+- name: US|US_speednode_0073
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0074
   password: None
   port: 9002
   server: 138.199.35.205
@@ -565,30 +676,43 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0198
+- name: US|US_speednode_0075
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0076
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0078
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0079
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0080
   port: 9002
   server: 138.199.35.203
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0199
-  port: 443
-  server: 137.175.22.96
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0200
-  password: 'null'
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0203
+- name: US|US_speednode_0093
   password: None
   port: 9002
   server: 138.199.35.217
@@ -597,39 +721,32 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0204
-  password: None
+- name: US|US_speednode_0094
+  password: 'null'
   port: 9002
-  server: 138.199.35.200
+  server: 138.199.35.210
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0205
+  username: 'null'
+- name: US|US_speednode_0142
   password: None
   port: 9002
-  server: 138.199.35.207
+  server: 138.199.35.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0206
-  password: None
+  username: 'null'
+- name: US|US_speednode_0097
   port: 9002
-  server: 138.199.35.209
+  server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US|US_speednode_0207
-  password: None
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0210
+- name: US|US_speednode_0100
   password: 'null'
   port: 9002
   server: 138.199.35.212
@@ -638,7 +755,30 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0211
+- name: US|US_speednode_0101
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US|US_speednode_0103
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0104
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US|US_speednode_0105
   password: 'null'
   port: 9002
   server: 138.199.35.200
@@ -647,90 +787,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US|US_speednode_0213
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0215
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0216
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0219
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US|US_speednode_0220
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0283
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0223
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0281
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0225
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US|US_speednode_0226
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: WARP-1
   type: wireguard
   server: 162.159.192.1
@@ -791,33 +847,34 @@ proxy-groups:
   proxies:
   - JP|JP 🇯🇵 | @Raydikalx | 174D18
   - JP|JP 🇯🇵 | @Raydikalx | 54D020
+  - JP|JP 🇯🇵 | @Raydikalx | 256754
+  - JP|JP 🇯🇵 | @Raydikalx | FA023E
   - JP|JP 🇯🇵 | @Raydikalx | 2F2D37
   - JP|JP 🇯🇵 | @Raydikalx | E4E31B
   - JP|JP 🇯🇵 | @Raydikalx | 3C738A
   - JP|JP 🇯🇵 | @Raydikalx | 558B42
   - JP|JP 🇯🇵 | @Raydikalx | 9B5C33
   - JP|JP 🇯🇵 | @Raydikalx | 75C7ED
-  - JP|JP 🇯🇵 | @Raydikalx | 735CD7
-  - SG|SG_speednode_0125
-  - SG|SG_speednode_0126
-  - SG|SG_speednode_0127
-  - SG|SG_speednode_0128
-  - SG|SG_speednode_0129
-  - SG|SG_speednode_0130
-  - SG|SG_speednode_0131
-  - SG|SG_speednode_0132
-  - SG|SG_speednode_0133
-  - SG|SG_speednode_0134
+  - SG|SG 🇸🇬 | @Raydikalx | CF0750
+  - SG|SG 🇸🇬 | @Raydikalx | 9442D3
+  - SG|SG 🇸🇬 | @Raydikalx | C83BE5
+  - SG|SG 🇸🇬 | @Raydikalx | FEBC1F
+  - SG|SG 🇸🇬 | @Raydikalx | E8BA0E
+  - SG|SG 🇸🇬 | @Raydikalx | CFF170
+  - SG|SG 🇸🇬 | @Raydikalx | 8F693A
+  - SG|SG 🇸🇬 | @Raydikalx | 09309A
+  - SG|SG 🇸🇬 | @Raydikalx | 8420FF
+  - SG|SG 🇸🇬 | @Raydikalx | 62568E
   - HK|HK 🇭🇰 | @Raydikalx | 41F631
-  - HK|HK 🇭🇰 | @Raydikalx | 065FA6
   - HK|HK 🇭🇰 | @Raydikalx | 9CF2DB
   - HK|HK 🇭🇰 | @Raydikalx | F73285
   - HK|HK 🇭🇰 | @Raydikalx | F5E9FC
   - HK|HK 🇭🇰 | @Raydikalx | 442A15
   - HK|HK 🇭🇰 | @Raydikalx | F125F6
   - HK|HK 🇭🇰 | @Raydikalx | FE9571
-  - HK|HK 🇭🇰 | @Raydikalx | FEFA4C
+  - HK|HK 🇭🇰 | @Raydikalx | A13AEB
   - HK|HK 🇭🇰 | @Raydikalx | 925D9B
+  - HK|HK 🇭🇰 | @Raydikalx | 190171
   - KR|KR 🇰🇷 | @Raydikalx | 7E8798
   - KR|KR 🇰🇷 | @Raydikalx | C1BBF7
   - KR|KR 🇰🇷 | @Raydikalx | DCBEC5
@@ -828,46 +885,46 @@ proxy-groups:
   - KR|KR 🇰🇷 | @Raydikalx | 4D6AD3
   - KR|KR 🇰🇷 | @Raydikalx | 232D4A
   - KR|KR 🇰🇷 | @Raydikalx | B757F6
-  - US|US_speednode_0183
-  - US|US_speednode_0187
-  - US|US_speednode_0273
-  - US|US_speednode_0170
-  - US|US_speednode_0179
-  - US|US_speednode_0251
-  - US|US_speednode_0194
-  - US|US_speednode_0258
-  - US|US_speednode_0265
-  - US|CA_speednode_0001
-  - US|US_speednode_0214
-  - US|US_speednode_0185
-  - US|US_speednode_0186
-  - US|US_speednode_0189
-  - US|US_speednode_0190
-  - US|US_speednode_0191
-  - US|US_speednode_0193
-  - US|US_speednode_0195
-  - US|US_speednode_0242
-  - US|US_speednode_0197
-  - US|US_speednode_0198
-  - US|US_speednode_0199
-  - US|US_speednode_0200
-  - US|US_speednode_0203
-  - US|US_speednode_0204
-  - US|US_speednode_0205
-  - US|US_speednode_0206
-  - US|US_speednode_0207
-  - US|US_speednode_0210
-  - US|US_speednode_0211
-  - US|US_speednode_0213
-  - US|US_speednode_0215
-  - US|US_speednode_0216
-  - US|US_speednode_0219
-  - US|US_speednode_0220
-  - US|US_speednode_0283
-  - US|US_speednode_0223
-  - US|US_speednode_0281
-  - US|US_speednode_0225
-  - US|US_speednode_0226
+  - US|US_speednode_0067
+  - US|US_speednode_0068
+  - US|US_speednode_0129
+  - US|US_speednode_0118
+  - US|US_speednode_0069
+  - US|US_speednode_0096
+  - US|US_speednode_0090
+  - US|US_speednode_0111
+  - US|US_speednode_0102
+  - US|US_speednode_0123
+  - US|US_speednode_0121
+  - US|US_speednode_0115
+  - US|US_speednode_0119
+  - US|US_speednode_0130
+  - US|US_speednode_0134
+  - US|US_speednode_0137
+  - US|US_speednode_0146
+  - US|US_speednode_0099
+  - US|US_speednode_0112
+  - US|US_speednode_0092
+  - US|US_speednode_0066
+  - US|US_speednode_0070
+  - US|US_speednode_0071
+  - US|US_speednode_0098
+  - US|US_speednode_0073
+  - US|US_speednode_0074
+  - US|US_speednode_0075
+  - US|US_speednode_0076
+  - US|US_speednode_0078
+  - US|US_speednode_0079
+  - US|US_speednode_0080
+  - US|US_speednode_0093
+  - US|US_speednode_0094
+  - US|US_speednode_0142
+  - US|US_speednode_0097
+  - US|US_speednode_0100
+  - US|US_speednode_0101
+  - US|US_speednode_0103
+  - US|US_speednode_0104
+  - US|US_speednode_0105
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -875,46 +932,46 @@ proxy-groups:
 - name: 美国优选
   type: url-test
   proxies:
-  - US|US_speednode_0183
-  - US|US_speednode_0187
-  - US|US_speednode_0273
-  - US|US_speednode_0170
-  - US|US_speednode_0179
-  - US|US_speednode_0251
-  - US|US_speednode_0194
-  - US|US_speednode_0258
-  - US|US_speednode_0265
-  - US|CA_speednode_0001
-  - US|US_speednode_0214
-  - US|US_speednode_0185
-  - US|US_speednode_0186
-  - US|US_speednode_0189
-  - US|US_speednode_0190
-  - US|US_speednode_0191
-  - US|US_speednode_0193
-  - US|US_speednode_0195
-  - US|US_speednode_0242
-  - US|US_speednode_0197
-  - US|US_speednode_0198
-  - US|US_speednode_0199
-  - US|US_speednode_0200
-  - US|US_speednode_0203
-  - US|US_speednode_0204
-  - US|US_speednode_0205
-  - US|US_speednode_0206
-  - US|US_speednode_0207
-  - US|US_speednode_0210
-  - US|US_speednode_0211
-  - US|US_speednode_0213
-  - US|US_speednode_0215
-  - US|US_speednode_0216
-  - US|US_speednode_0219
-  - US|US_speednode_0220
-  - US|US_speednode_0283
-  - US|US_speednode_0223
-  - US|US_speednode_0281
-  - US|US_speednode_0225
-  - US|US_speednode_0226
+  - US|US_speednode_0067
+  - US|US_speednode_0068
+  - US|US_speednode_0129
+  - US|US_speednode_0118
+  - US|US_speednode_0069
+  - US|US_speednode_0096
+  - US|US_speednode_0090
+  - US|US_speednode_0111
+  - US|US_speednode_0102
+  - US|US_speednode_0123
+  - US|US_speednode_0121
+  - US|US_speednode_0115
+  - US|US_speednode_0119
+  - US|US_speednode_0130
+  - US|US_speednode_0134
+  - US|US_speednode_0137
+  - US|US_speednode_0146
+  - US|US_speednode_0099
+  - US|US_speednode_0112
+  - US|US_speednode_0092
+  - US|US_speednode_0066
+  - US|US_speednode_0070
+  - US|US_speednode_0071
+  - US|US_speednode_0098
+  - US|US_speednode_0073
+  - US|US_speednode_0074
+  - US|US_speednode_0075
+  - US|US_speednode_0076
+  - US|US_speednode_0078
+  - US|US_speednode_0079
+  - US|US_speednode_0080
+  - US|US_speednode_0093
+  - US|US_speednode_0094
+  - US|US_speednode_0142
+  - US|US_speednode_0097
+  - US|US_speednode_0100
+  - US|US_speednode_0101
+  - US|US_speednode_0103
+  - US|US_speednode_0104
+  - US|US_speednode_0105
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
